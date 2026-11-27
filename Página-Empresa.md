@@ -34,9 +34,9 @@ No método `build`, os blocos são chamados sequencialmente dentro da `Column` p
 
 # Tabela de Funções e Componentes
 
-| Nome do Componente / Função | Arquivo | Tipo | Descrição da Funcionalidade |
-| :--- | :--- | :--- | :--- |
-| `PaginaEmpresa` | `paginas/pagina_empresa.dart` | Classe (StatefulWidget) | Inicializa a tela, gerencia o `ScrollController` e define a estrutura linear. |
-| `_criarCardTexto()` | `paginas/pagina_empresa.dart` | Função Privada | Monta um container estilizado com título e parágrafo de texto, recebendo a cor da borda como parâmetro. |
-| `_criarCardImagem()` | `paginas/pagina_empresa.dart` | Função Privada | Monta um container estilizado com uma imagem via `Image.asset`, garantindo o corte correto dos cantos arredondados. |
-| `build()` | `paginas/pagina_empresa.dart` | Método de Ciclo de Vida | Orquestra a chamada sequencial das funções construtoras para montar o conteúdo na tela. |
+| Nome do Componente / Função | Tipo | Descrição da Funcionalidade |
+| :--- | :--- | :--- |
+| `PaginaEmpresa`| Classe (StatefulWidget) | Inicializa a tela, gerencia o `ScrollController` e define a estrutura linear. |
+| `_criarCardTexto()` | Função Privada | Monta um container estilizado com título e parágrafo de texto, recebendo a cor da borda como parâmetro. |
+| `_criarCardImagem()` | Função Privada | Monta um container estilizado com uma imagem via `Image.asset`, garantindo o corte correto dos cantos arredondados. |
+| `build()` | Método de Ciclo de Vida | Orquestra a chamada sequencial das funções construtoras para montar o conteúdo na tela. |
