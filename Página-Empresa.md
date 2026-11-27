@@ -25,9 +25,18 @@ Para evitar a repetição excessiva de código (já que a página possui sete bl
 
 ### 3. Montagem do Conteúdo no `build`
 No método `build`, os blocos são chamados sequencialmente dentro da `Column` principal, alternando entre textos e imagens. Cada chamada passa as informações específicas que serão renderizadas. Exemplo:
-```dart
-_criarCardTexto(
-  titulo: 'Sobre a Empresa',
-  texto: 'A Mechanical Bromance é uma empresa...',
-  corBorda: const Color.fromARGB(255, 168, 83, 214),
-),
+
+`_criarCardTexto(`
+  `titulo: 'Sobre a Empresa',`
+  `texto: 'A Mechanical Bromance é uma empresa...',`
+  `corBorda: const Color.fromARGB(255, 168, 83, 214),`
+`)`
+
+# Tabela de Funções e Componentes
+
+| Nome do Componente / Função | Arquivo | Tipo | Descrição da Funcionalidade |
+| :--- | :--- | :--- | :--- |
+| `PaginaEmpresa` | `paginas/pagina_empresa.dart` | Classe (StatefulWidget) | Inicializa a tela, gerencia o `ScrollController` e define a estrutura linear. |
+| `_criarCardTexto()` | `paginas/pagina_empresa.dart` | Função Privada | Monta um container estilizado com título e parágrafo de texto, recebendo a cor da borda como parâmetro. |
+| `_criarCardImagem()` | `paginas/pagina_empresa.dart` | Função Privada | Monta um container estilizado com uma imagem via `Image.asset`, garantindo o corte correto dos cantos arredondados. |
+| `build()` | `paginas/pagina_empresa.dart` | Método de Ciclo de Vida | Orquestra a chamada sequencial das funções construtoras para montar o conteúdo na tela. |
