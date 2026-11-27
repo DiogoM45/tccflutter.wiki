@@ -1,4 +1,4 @@
-### Descrição
+# Descrição
 
 Essa é a página inicial da wiki da aplicação mobile do projeto de gamificação para a clínica estética Pomo de Eris. Aqui você encontrará o índice de todas as páginas e um resumo de seu conteúdo. Além de uma explicação sobre a aplicação, sua funcionalidade e seus envolvidos.
 
