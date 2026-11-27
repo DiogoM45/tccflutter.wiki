@@ -25,3 +25,13 @@ O layout é composto por:
 3.  **Injeção de Conteúdo (Spread Operator):** O bloco central da página utiliza a seguinte sintaxe:
     ```dart
     ...curiosidades.map(construirCardCuriosidade)
+
+# Tabela de Funções e Componentes
+
+| Nome do Componente / Função | Arquivo | Tipo | Descrição da Funcionalidade |
+| :--- | :--- | :--- | :--- |
+| `Curiosidade` | `modelos/curiosidade.dart` | Classe (Modelo) | Define a estrutura obrigatória (título e texto) para cada fato. |
+| `curiosidades` | `dados/curiosidades.dart` | Lista Constante | Armazena os dados reais dos fatos listados na tela. |
+| `construirCardCuriosidade()` | `construtores/construir_curiosidade.dart` | Função Construtora | Recebe um objeto `Curiosidade` e monta o Container estilizado com as cores e tipografia definidas. |
+| `PaginaCuriosidades` | `paginas/pagina_curiosidades.dart` | Classe (StatefulWidget) | Gerencia o estado do `ScrollController` e orquestra o layout da tela. |
+| `.map()` + `...` (Spread) | `paginas/pagina_curiosidades.dart` | Operador de Sintaxe | Itera sobre a lista de dados, converte em widgets e os insere individualmente na `Column`. |
