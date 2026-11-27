@@ -1,1 +1,2 @@
-a
+# Explicação Visual
+# Explicação Técnica
