@@ -1,7 +1,8 @@
 # Parte Visual
 
+<img width="612" height="935" alt="Captura de tela 2026-11-27 192422" src="https://github.com/user-attachments/assets/4261c06d-11aa-4b7a-a889-e5d32ef4701e" />
 
----
+A página de curiosidades contém 10 curiosidades sobre as inspirações para o projeto e suas fontes, curiosidades gerais envolvendo o desenvolvimento do projeto, easter eggs e fatos humorosos.
 
 # Parte Técnica
 
