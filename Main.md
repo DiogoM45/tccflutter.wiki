@@ -1,8 +1,10 @@
 # Parte Visual
 
+<img width="755" height="938" alt="Captura de tela 2026-11-27 192823" src="https://github.com/user-attachments/assets/24692714-e316-4892-80cd-a3aed952b999" />
 
+<img width="103" height="77" alt="Captura de tela 2026-11-27 193005" src="https://github.com/user-attachments/assets/39440ecd-4f26-4e7c-97c9-a47467fe40d3" />
 
----
+A estrutura Main cria a barra lateral, a principal forma de navegação entre as páginas, o leve filtro escuro sobre a tela fora da menu de navegação e o botão flutuante que contém o menu lateral com os botões de navegação vindos do JSON.
 
 # Parte Técnica
 
