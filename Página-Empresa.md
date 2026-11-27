@@ -1,5 +1,9 @@
 # Parte Visual
 
+<img width="616" height="931" alt="Captura de tela 2026-11-27 192114" src="https://github.com/user-attachments/assets/4e9561a6-7b53-44c9-ba45-8385c3e94491" />
+
+A página da empresa apresenta através de widgets de texto e imagens em sequência um pouco dos conceitos da empresa criadora da gamificação, Mechanical Bromance, informando sobre seus valores, história, identidade visual e mascote.
+
 ---
 
 # Parte Técnica
