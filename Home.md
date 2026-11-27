@@ -1,8 +1,11 @@
-# Descrição
+# Bem Vindo!
 
 Essa é a página inicial da wiki da aplicação mobile do projeto de gamificação para a clínica estética Pomo de Eris. Aqui você encontrará o índice de todas as páginas e um resumo de seu conteúdo. Além de uma explicação sobre a aplicação, sua funcionalidade e seus envolvidos.
 
-A aplicação mobile da gamificação tem como objetivo principal a divulgação e marketing da empresa cliente, com a visão de design e funcionamento desenvolvida completamente pela empresa contratada, Mechanical Bromance, uma empresa criada em 2024 que usou para a aplicação mobile seus conceitos no SDK Flutter e conhecimento sobre a linguagem Dart para desenvolver a aplicação para dispositivos móveis.
+A aplicação mobile da gamificação tem como objetivo principal a divulgação e marketing da empresa cliente, com a visão de design e funcionamento desenvolvida completamente pela empresa contratada, Mechanical Bromance, uma empresa criada em 2024 que usou para a aplicação mobile seus conceitos em: 
+
+`* SDK FLUTTER E SEUS MATERIALS`
+`* LINGUAGEM DART`
 
 # Índice
 
