@@ -8,25 +8,30 @@ A tela de Créditos foi projetada para ser responsiva e adaptável, organizando 
 
 ### 1. Estrutura de Dados (Modelo e Dados)
 *   **Modelo (`credito.dart`):** A classe `Credito` define a estrutura de cada perfil. Ela exige as propriedades `nome`, `cargo` e `caminhoImagem`. A propriedade `descricao` é do tipo `String?` (nula por padrão), tornando-a opcional. O construtor da classe é declarado como `const` para permitir a criação de listas imutáveis (constantes).
+
 *   **Dados (`creditos.dart`):** Contém a lista `const List<Credito>` preenchida com as informações reais da equipe (Luan, Diogo, Kevin, Guilherme e Vinícius).
 
 ### 2. Builder de Componentes (`construirCartaoCredito`)
 Localizada na pasta `construtores`, esta função recebe um objeto `Credito` e retorna um cartão visual (`Widget`).
+
 *   **Dimensões e Alinhamento:** Utiliza um `SizedBox` com largura fixa de 220 pixels. Isso garante que todos os cartões tenham o mesmo tamanho de base, independentemente do comprimento do texto interno, mantendo a simetria da grade.
+
 *   **Tratamento de Imagem:** O `Image.asset` é configurado com `fit: BoxFit.cover` para preencher o quadro sem distorcer a imagem. Além disso, inclui um `errorBuilder` que renderiza um ícone genérico de usuário (`Icons.person`) caso o arquivo de imagem não seja encontrado, evitando a quebra do aplicativo.
+
 *   **Renderização Condicional:** A descrição só é renderizada se não for nula e não estiver vazia. Isso é garantido pelo trecho `if (credito.descricao != null && credito.descricao!.isNotEmpty) ...[ ... ]`. O uso do Spread Operator (`...`) permite que o `SizedBox` e o `Text` da descrição sejam injetados na árvore de widgets apenas quando a condição for verdadeira.
 
 ### 3. Gerenciamento de Estado e Layout (`PaginaCreditos`)
 A página é um `StatefulWidget`, pois gerencia o ciclo de vida de um `ScrollController` (iniciado no `initState` e destruído no `dispose`).
+
 *   **Controle de Rolagem:** O `Scrollbar` e o `SingleChildScrollView` utilizam o mesmo `_scrollController`. O `physics: const AlwaysScrollableScrollPhysics()` garante que a rolagem funcione mesmo em telas grandes, mantendo a usabilidade da barra de rolagem no navegador.
+
 *   **Organização em Grade (`Wrap`):** A página utiliza o widget `Wrap`. O `Wrap` posiciona os cartões lado a lado enquanto houver espaço na tela e, automaticamente, quebra para a linha de baixo quando o limite horizontal é atingido.
+
 *   **Introdução de Conteúdo:** A lista de cartões é gerada por `creditos.map(construirCartaoCredito).toList()`. O `.map()` converte cada objeto `Credito` em um cartão visual, e o `.toList()` transforma o resultado em uma lista aceitável pelo `Wrap`.
 
 ---
 
 ## Tabela de Funções e Componentes
-
-A tabela a seguir resume a responsabilidade de cada bloco estrutural do arquivo relacionado à página de Créditos.
 
 | Nome do Componente / Função | Arquivo | Tipo | Descrição da Funcionalidade |
 | :--- | :--- | :--- | :--- |
@@ -36,5 +41,3 @@ A tabela a seguir resume a responsabilidade de cada bloco estrutural do arquivo 
 | `PaginaCreditos` | `paginas/pagina_creditos.dart` | Classe (StatefulWidget) | Gerencia o estado do `ScrollController` e administra o layout da tela. |
 | `Wrap` | `paginas/pagina_creditos.dart` | Widget de Layout | Cria um grid responsivo que adapta a quantidade de cartões por linha de acordo com a largura da tela. |
 | `errorBuilder` | `construtores/construircreditos.dart` | Propriedade de Widget | Captura falhas no carregamento da imagem e exibe um ícone substituto em vez de quebrar a tela. |
-
----
