@@ -1,6 +1,8 @@
 # Parte Visual
 
----
+<img width="760" height="931" alt="Captura de tela 2026-11-27 192609" src="https://github.com/user-attachments/assets/63b462cf-ca15-4840-af42-3c87e348f3e3" />
+
+A página de créditos exibe os integrantes da Mechanical Bromance envolvidos no desenvolvimento da aplicação mobile e gamificação, informando seu nome, cargo e pequena descrição.
 
 # Parte Técnica
 
@@ -29,7 +31,6 @@ A página é um `StatefulWidget`, pois gerencia o ciclo de vida de um `ScrollCon
 
 *   **Introdução de Conteúdo:** A lista de cartões é gerada por `creditos.map(construirCartaoCredito).toList()`. O `.map()` converte cada objeto `Credito` em um cartão visual, e o `.toList()` transforma o resultado em uma lista aceitável pelo `Wrap`.
 
----
 
 ## Tabela de Funções e Componentes
 
