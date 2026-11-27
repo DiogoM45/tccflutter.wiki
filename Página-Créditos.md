@@ -19,9 +19,8 @@ Localizada na pasta `construtores`, esta função recebe um objeto `Credito` e r
 ### 3. Gerenciamento de Estado e Layout (`PaginaCreditos`)
 A página é um `StatefulWidget`, pois gerencia o ciclo de vida de um `ScrollController` (iniciado no `initState` e destruído no `dispose`).
 *   **Controle de Rolagem:** O `Scrollbar` e o `SingleChildScrollView` utilizam o mesmo `_scrollController`. O `physics: const AlwaysScrollableScrollPhysics()` garante que a rolagem funcione mesmo em telas grandes, mantendo a usabilidade da barra de rolagem no navegador.
-*   **Espaçamento (Padding):** O padding superior (`top: 80.0`) é crucial para que o conteúdo não fique obstruído pelo botão flutuante do menu hambúrguer (presente no `main.dart`).
-*   **Organização em Grade (`Wrap`):** Em vez de usar um `Column` vertical simples ou um `GridView` engessado, a página utiliza o widget `Wrap`. O `Wrap` posiciona os cartões lado a lado enquanto houver espaço na tela e, automaticamente, quebra para a linha de baixo quando o limite horizontal é atingido.
-*   **Injeção de Conteúdo:** A lista de cartões é gerada por `creditos.map(construirCartaoCredito).toList()`. O `.map()` converte cada objeto `Credito` em um cartão visual, e o `.toList()` transforma o resultado em uma lista aceitável pelo `Wrap`.
+*   **Organização em Grade (`Wrap`):** A página utiliza o widget `Wrap`. O `Wrap` posiciona os cartões lado a lado enquanto houver espaço na tela e, automaticamente, quebra para a linha de baixo quando o limite horizontal é atingido.
+*   **Introdução de Conteúdo:** A lista de cartões é gerada por `creditos.map(construirCartaoCredito).toList()`. O `.map()` converte cada objeto `Credito` em um cartão visual, e o `.toList()` transforma o resultado em uma lista aceitável pelo `Wrap`.
 
 ---
 
@@ -34,7 +33,7 @@ A tabela a seguir resume a responsabilidade de cada bloco estrutural do arquivo 
 | `Credito` | `modelos/credito.dart` | Classe (Modelo) | Define a estrutura de dados (nome, cargo, imagem e descrição opcional). |
 | `creditos` | `dados/credito.dart` | Lista Constante | Armazena as informações reais dos membros da equipe. |
 | `construirCartaoCredito()` | `construtores/construircreditos.dart` | Função Construtora | Recebe um objeto `Credito` e monta o cartão visual com moldura, imagem de fallback e textos. |
-| `PaginaCreditos` | `paginas/pagina_creditos.dart` | Classe (StatefulWidget) | Gerencia o estado do `ScrollController` e orquestra o layout da tela. |
+| `PaginaCreditos` | `paginas/pagina_creditos.dart` | Classe (StatefulWidget) | Gerencia o estado do `ScrollController` e administra o layout da tela. |
 | `Wrap` | `paginas/pagina_creditos.dart` | Widget de Layout | Cria um grid responsivo que adapta a quantidade de cartões por linha de acordo com a largura da tela. |
 | `errorBuilder` | `construtores/construircreditos.dart` | Propriedade de Widget | Captura falhas no carregamento da imagem e exibe um ícone substituto em vez de quebrar a tela. |
 
