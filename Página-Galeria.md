@@ -1,5 +1,8 @@
 # Parte Visual
 
+<img width="612" height="928" alt="Captura de tela 2026-11-27 191715" src="https://github.com/user-attachments/assets/545674c5-528c-497d-b72c-41829c5bc5b6" />
+
+A página da galeria utiliza uma maneira similar a da gamificação para filtrar seus conteúdos, que são todos diferentes fotos da gamificação e seus conceitos. Filtrando o conteúdo através de botões com os valores "Todos" para exibir todas as imagens, "Personagens" para exibir apenas as imagens envolvendo os dois personagens do jogo, um botão para "Minigames" para exibir imagens envolvendo somente os minigames e por fim um botão para exibir imagens referente a Interface do jogo.
 
 # Parte Técnica
 
