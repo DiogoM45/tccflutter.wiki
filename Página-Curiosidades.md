@@ -1,7 +1,8 @@
 # Parte Visual
 
+<img width="612" height="935" alt="Captura de tela 2026-11-27 192422" src="https://github.com/user-attachments/assets/64c54382-68d2-44ea-8a2c-a0c595c0b043" />
 
----
+A página de curiosidades contém algumas curiosidades sobre a criação do jogo, fontes, inspirações e easter eggs.
 
 # Parte Técnica
 
