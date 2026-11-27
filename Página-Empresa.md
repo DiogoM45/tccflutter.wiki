@@ -9,18 +9,23 @@ A página da Empresa não utiliza dados dinâmicos vindos de listas em arquivos 
 ### 1. Gerenciamento de Estado e Layout (`PaginaEmpresa`)
 A página é implementada como um `StatefulWidget`. Com seu uso novamente envolvido com a necessidade de gerenciar o ciclo de vida do `ScrollController`. Este controlador serve para permitir que a barra de rolagem (`Scrollbar`) funcione corretamente e seja arrastável na versão Web, sendo devidamente descartado no método `dispose`.
 
-A estrutura de layout segue o padrão de leitura vertical:
 1.  **Rolagem:** `Scrollbar` e `SingleChildScrollView` englobam todo o conteúdo. O padding superior de 80 pixels evita que os cartões fiquem ocultos sob o botão do menu principal.
+
 2.  **Alinhamento:** Uma `Column` centralizada organiza os blocos (widgets) de cima para baixo.
 
 ### 2. Builders Locais 
 Para evitar a repetição excessiva de código (Através de vários containers), existem duas funções exclusivas dentro da própria classe `_PaginaEmpresaState`. Elas atuam como builders locais de widgets:
 
 *   **`_criarCardTexto`:** Recebe três parâmetros obrigatórios: `titulo`, `texto` e `corBorda`. 
+
     *   Retorna um `Container` com largura fixa de 800 pixels, fundo roxo escuro (`Color.fromARGB(255, 39, 6, 39)`) e uma borda cuja cor é dinâmica.
+
     *   Internamente, utiliza uma `Column` com `crossAxisAlignment: CrossAxisAlignment.start` para garantir que o texto seja alinhado à esquerda, otimizando a leitura de parágrafos longos. O texto possui `height: 1.5` para espaçamento entre linhas.
+
 *   **`_criarCardImagem`:** Recebe `caminhoImagem` e `corBorda`.
+
     *   Retorna um `Container` (largura de 500 pixels) com `clipBehavior: Clip.antiAlias`. Essa propriedade é crucial para que a imagem respeite o `borderRadius` do container, não vazando pelos cantos arredondados.
+
     *   Utiliza o `Image.asset` com `fit: BoxFit.cover` para preencher o espaço delimitado sem distorcer a imagem.
 
 ### 3. Montagem do Conteúdo no `build`
