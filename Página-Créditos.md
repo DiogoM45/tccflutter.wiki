@@ -10,7 +10,7 @@ A tela de Créditos foi projetada para ser responsiva e adaptável, organizando 
 *   **Modelo (`credito.dart`):** A classe `Credito` define a estrutura de cada perfil. Ela exige as propriedades `nome`, `cargo` e `caminhoImagem`. A propriedade `descricao` é do tipo `String?` (nula por padrão), tornando-a opcional. O construtor da classe é declarado como `const` para permitir a criação de listas imutáveis (constantes).
 *   **Dados (`creditos.dart`):** Contém a lista `const List<Credito>` preenchida com as informações reais da equipe (Luan, Diogo, Kevin, Guilherme e Vinícius).
 
-### 2. A Fábrica de Componentes (`construirCartaoCredito`)
+### 2. Builder de Componentes (`construirCartaoCredito`)
 Localizada na pasta `construtores`, esta função recebe um objeto `Credito` e retorna um cartão visual (`Widget`).
 *   **Dimensões e Alinhamento:** Utiliza um `SizedBox` com largura fixa de 220 pixels. Isso garante que todos os cartões tenham o mesmo tamanho de base, independentemente do comprimento do texto interno, mantendo a simetria da grade.
 *   **Tratamento de Imagem:** O `Image.asset` é configurado com `fit: BoxFit.cover` para preencher o quadro sem distorcer a imagem. Além disso, inclui um `errorBuilder` que renderiza um ícone genérico de usuário (`Icons.person`) caso o arquivo de imagem não seja encontrado, evitando a quebra do aplicativo.
