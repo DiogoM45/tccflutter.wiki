@@ -4,7 +4,6 @@
 
 A página da gamificação apresenta diferentes sequencias de widgets informando sobre os assuntos "Personagens", "Minigames", "Interface" e "Mecânicas", filtrando cada um dos assuntos + lista de widgets através de botões para filtrar.
 
----
 
 # Parte Técnica
 
