@@ -24,7 +24,7 @@ A pasta de **Modelos** contém os "moldes" ou "plantas" dos dados utilizados nas
 
 *   **Como funciona:** Uma classe de modelo (como `credito.dart`, `curiosidades.dart` e `imagem_galeria.dart`) necessita de dados para montar os widgets e recursos do aplicativo, o arquivo de modelo apenas define quais propriedades aquele item deve ter (ex: `String nome`, `String caminhoImagem`). 
 
-*   **O porquê:** Garantimos que o Dart vai avisar se tentarmos criar um novo integrante da equipe e esquecermos de preencher alguma informação obrigatória, evitando erros silenciosos.
+*   **O porquê:** Modelos garantem que o Dart vai avisar caso uma tentativa de criar um novo integrante da equipe falte o preenchimento de alguma informação obrigatória, evitando erros silenciosos.
 
 ## 3. `lib/dados/` 
 A pasta de **Dados** atua como o "banco de dados local" da aplicação.
