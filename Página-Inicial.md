@@ -4,7 +4,6 @@
 
 A página inicial contém um texto de boas vindas e introdução junto com cartões com ícones respectivos de cada página e seus nomes.
 
----
 
 # Parte Técnica
 
