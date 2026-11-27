@@ -4,7 +4,6 @@
 
 A página da empresa apresenta através de widgets de texto e imagens em sequência um pouco dos conceitos da empresa criadora da gamificação, Mechanical Bromance, informando sobre seus valores, história, identidade visual e mascote.
 
----
 
 # Parte Técnica
 
