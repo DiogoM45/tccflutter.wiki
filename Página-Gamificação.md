@@ -1,6 +1,8 @@
 # Parte Visual
 
+<img width="616" height="935" alt="Captura de tela 2026-11-27 191528" src="https://github.com/user-attachments/assets/dbf6f02d-4530-4232-bbc8-3121f6227aff" />
 
+A página da gamificação apresenta diferentes sequencias de widgets informando sobre os assuntos "Personagens", "Minigames", "Interface" e "Mecânicas", filtrando cada um dos assuntos + lista de widgets através de botões para filtrar.
 
 ---
 
