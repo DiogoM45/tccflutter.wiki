@@ -6,14 +6,14 @@
 
 # Parte Técnica
 
-O arquivo `main.dart` atua como o ponto de entrada da aplicação e o central da interface. Ele é responsável por inicializar o sistema, aplicar as configurações globais e gerenciar a troca de telas sem a necessidade de recarregar a aplicação.
+O arquivo `main.dart` atua como o ponto de entrada da aplicação e o central da interface de toda a aplicação. Esse arquivo é responsável por inicializar o sistema, aplicar as configurações globais e gerenciar a troca de telas sem a necessidade de recarregar a aplicação.
 
 ### 1. Inicialização e Tema Global (`MyApp`)
 A função `main()` chama o `runApp()`, que inicializa o widget `MyApp`. Este widget é um `StatelessWidget` (pois suas configurações não se alteram durante a execução) e configura o `MaterialApp`. 
 Neste bloco, são definidas diretrizes globais, como a remoção da faixa de debug (`debugShowCheckedModeBanner: false`) e a aplicação da fonte customizada *Press Start 2P* (via pacote `google_fonts`) em toda a interface.
 
 ### 2. Gerenciamento de Estado (`_MyHomePageState`)
-O núcleo lógico da aplicação reside no `StatefulWidget` `MyHomePage`. O estado (State) gerencia três variáveis principais:
+A parte central da lógica da aplicação reside no `StatefulWidget` `MyHomePage`. O estado (State) gerencia três variáveis principais:
 *   `_dadosMenu` (Future): Armazena a promessa de carregamento dos dados do menu lateral.
 *   `menuAberto` (bool): Controla a visibilidade do menu lateral e do fundo escurecido.
 *   `paginaSelecionada` (String?): Armazena a chave de identificação da página atual, iniciando como nula.
