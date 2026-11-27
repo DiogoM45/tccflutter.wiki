@@ -1,5 +1,9 @@
 # Parte Visual
 
+<img width="595" height="927" alt="Captura de tela 2026-11-27 191411" src="https://github.com/user-attachments/assets/544e38fc-e04e-4ef3-8709-c320932ad6eb" />
+
+A página inicial contém um texto de boas vindas e introdução junto com cartões com ícones respectivos de cada página e seus nomes.
+
 ---
 
 # Parte Técnica
