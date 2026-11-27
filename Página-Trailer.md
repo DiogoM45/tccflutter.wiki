@@ -4,7 +4,6 @@
 
 A página do trailer apresenta o trailer da gamificação com as funcões comuns do youtube como velocidade do vídeo e qualidade.
 
----
 
 ## Parte Técnica
 
