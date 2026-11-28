@@ -2,12 +2,11 @@
 
 Essa seção da wiki apresenta a arquitetura do projeto, que tem como principal aspecto a organização e funcionalidade das pastas do projeto e seus arquivos. Facilitando assim a localização de conceitos e "features" no projeto.
 
----
 
 # Detalhamento das Pastas
 
 ## 1. `assets/` 
-Fica fora da pasta `lib/` (que contém o código Dart), mas é extremamente necessária para a aplicação. Aqui ficam os arquivos que o app consome e assimila, mas não compila esses arquivos.
+Fica fora da pasta `lib/` que contém o código Dart, mas é extremamente necessária para a aplicação. Aqui ficam os arquivos que o app consome e assimila, mas não compila esses arquivos.
 
 *   **`assets/json/`**: Contém os arquivos `botoes.json` e `icones.json`. Eles são a base do menu lateral dinâmico. O app lê esses arquivos em tempo de execução para construir a interface do app.
 
@@ -56,7 +55,7 @@ O arquivo raiz da aplicação. Ele inicializa o aplicativo (`runApp`), configura
 
 # O Fluxo de Dados
 
-A comunicação entre as pastas segue um fluxo unidirecional e organizado, muito comum em arquiteturas modernas de desenvolvimento. Podemos resumir o ciclo de vida de um componente da seguinte forma:
+A comunicação entre as pastas segue um fluxo unidirecional e organizado, muito comum em arquiteturas modernas de desenvolvimento. É possível resumir o ciclo de vida de um componente da seguinte forma:
 
 > **Fluxo:** `Modelo` > `Dados` > `Construtor` > `Página`
 
