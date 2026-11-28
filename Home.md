@@ -11,6 +11,8 @@ A aplicação mobile da gamificação tem como objetivo principal a divulgação
 
 [Arquitetura do Projeto](Arquitetura-do-Projeto), *Informa sobre a estrutura de arquivos e pastas do projeto.*
 
+[Diagrama de Classes](Diagrama-de-Classes), *Documento que informa a funcionalidade das classes do mobile.*
+
 [Main](Main), *Informa sobre a estrutura principal do Mobile.*
 
 [Página de Créditos](Página-Créditos), *Informa sobre a parte visual e técnica da página de Créditos.*
